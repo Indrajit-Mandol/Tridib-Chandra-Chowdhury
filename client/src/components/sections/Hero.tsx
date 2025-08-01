@@ -65,9 +65,9 @@ export default function Hero({ onBookAppointment }: HeroProps) {
           
           <div className="relative">
             <img 
-              src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
-              alt="Professional medical consultation" 
-              className="rounded-2xl shadow-2xl w-full h-auto" 
+              src="https://www.fortishealthcare.com/drupal-data/doctors/dr-tridib-chandra-chowdhury-12458.jpg" 
+              alt="Dr. Tridib Chandra Chowdhury - Expert Neurologist" 
+              className="rounded-2xl shadow-2xl w-full h-auto object-cover max-h-[600px]" 
             />
             
             <div className="absolute -bottom-4 -left-4 bg-white p-4 rounded-xl shadow-lg">
