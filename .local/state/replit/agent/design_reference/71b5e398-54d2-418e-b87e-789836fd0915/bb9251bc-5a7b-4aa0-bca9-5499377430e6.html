@@ -1,0 +1,769 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Tridib Chandra Chowdhury - Expert Neurologist in Kolkata | Book Appointment</title>
+    <meta name="description" content="Dr. Tridib Chandra Chowdhury, renowned neurologist with 22+ years experience. Specialist in epilepsy, stroke, headache disorders. Book appointment at Manipal Hospital Mukundapur, Fortis Anandapur.">
+    <meta name="keywords" content="neurologist kolkata, dr tridib chowdhury, epilepsy treatment, stroke specialist, headache doctor, manipal hospital">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'medical-blue': '#2563eb',
+                        'light-blue': '#dbeafe',
+                        'success-green': '#10b981',
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'float-delayed': 'float 6s ease-in-out 2s infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'bounce-slow': 'bounce 3s infinite',
+                    }
+                }
+            }
+        };
+    </script>
+    
+    <style>
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+        
+        .medical-icon-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .medical-icon-float:nth-child(2) {
+            animation-delay: 1s;
+        }
+        
+        .medical-icon-float:nth-child(3) {
+            animation-delay: 2s;
+        }
+        
+        .medical-icon-float:nth-child(4) {
+            animation-delay: 3s;
+        }
+        
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 50%, #dbeafe 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body class="font-inter antialiased smooth-scroll bg-white">
+    <!-- @COMPONENT: NavigationHeader -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-md z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-medical-blue rounded-full flex items-center justify-center">
+                        <i class="fas fa-brain text-white text-lg"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-lg font-semibold text-gray-900">Dr. Tridib Chowdhury</h1>
+                        <p class="text-xs text-gray-600">Neurologist</p>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-gray-700 hover:text-medical-blue transition-colors">About</a>
+                    <a href="#services" class="text-gray-700 hover:text-medical-blue transition-colors">Services</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-medical-blue transition-colors">Reviews</a>
+                    <a href="#contact" class="text-gray-700 hover:text-medical-blue transition-colors">Contact</a>
+                    <button class="bg-success-green text-white px-4 py-2 rounded-lg hover:bg-green-600 transition-colors font-medium">
+                        Book Appointment
+                    </button>
+                </div>
+                
+                <button class="md:hidden p-2 text-gray-700">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: NavigationHeader -->
+
+    <!-- Floating Medical Elements -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none z-10">
+        <div class="absolute top-20 left-10 medical-icon-float opacity-20">
+            <i class="fas fa-stethoscope text-medical-blue text-4xl"></i>
+        </div>
+        <div class="absolute top-40 right-20 medical-icon-float opacity-20">
+            <i class="fas fa-heartbeat text-medical-blue text-3xl"></i>
+        </div>
+        <div class="absolute bottom-40 left-20 medical-icon-float opacity-20">
+            <i class="fas fa-pills text-medical-blue text-3xl"></i>
+        </div>
+        <div class="absolute bottom-20 right-10 medical-icon-float opacity-20">
+            <i class="fas fa-microscope text-medical-blue text-3xl"></i>
+        </div>
+    </div>
+
+    <!-- @COMPONENT: HeroSection -->
+    <section class="pt-16 pb-20 hero-gradient relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center min-h-[600px]">
+                <div class="space-y-8">
+                    <div class="space-y-4">
+                        <h1 class="text-4xl lg:text-5xl font-bold text-gray-900 leading-tight">
+                            Expert Neurological Care with 
+                            <span class="text-medical-blue">22+ Years</span> 
+                            of Experience
+                        </h1>
+                        <p class="text-xl text-gray-600 leading-relaxed">
+                            Dr. Tridib Chandra Chowdhury, DM Neurology - Specialized treatment for epilepsy, stroke, headache disorders, and movement disorders with compassionate, personalized care.
+                        </p>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-success-green text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-green-600 transition-all transform hover:scale-105 shadow-lg">
+                            <i class="fas fa-calendar-plus mr-2"></i>
+                            Book Appointment
+                        </button>
+                        <button class="border-2 border-medical-blue text-medical-blue px-8 py-4 rounded-xl font-semibold text-lg hover:bg-medical-blue hover:text-white transition-all">
+                            <i class="fas fa-phone mr-2"></i>
+                            Call Now
+                        </button>
+                    </div>
+                    
+                    <div class="flex items-center space-x-6 pt-4">
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-medical-blue">22+</div>
+                            <div class="text-sm text-gray-600">Years Experience</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-medical-blue">4.9★</div>
+                            <div class="text-sm text-gray-600">Patient Rating</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-medical-blue">290+</div>
+                            <div class="text-sm text-gray-600">Reviews</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <!-- Professional medical consultation image -->
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                         alt="Professional medical consultation" 
+                         class="rounded-2xl shadow-2xl w-full h-auto" />
+                    
+                    <div class="absolute -bottom-4 -left-4 bg-white p-4 rounded-xl shadow-lg">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-12 h-12 bg-success-green rounded-full flex items-center justify-center animate-pulse-slow">
+                                <i class="fas fa-check text-white text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-semibold text-gray-900">Available Today</div>
+                                <div class="text-xs text-gray-600">Multiple locations</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: HeroSection -->
+
+    <!-- @COMPONENT: AboutSection -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                    Meet Dr. Tridib Chandra Chowdhury
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Renowned neurologist with extensive expertise in treating complex neurological conditions
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="space-y-4">
+                        <h3 class="text-2xl font-semibold text-gray-900">Qualifications & Experience</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-graduation-cap text-medical-blue"></i>
+                                <span class="text-gray-700">MBBS (North Bengal Medical College, 2001)</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-graduation-cap text-medical-blue"></i>
+                                <span class="text-gray-700">MD General Medicine (R.G. Kar Medical College, 2008)</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-graduation-cap text-medical-blue"></i>
+                                <span class="text-gray-700">DM Neurology (Bangur Institute of Neurosciences, 2012)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <h3 class="text-2xl font-semibold text-gray-900">Professional Memberships</h3>
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="bg-white p-3 rounded-lg shadow-sm">
+                                <div class="text-sm font-medium text-gray-900">IAN</div>
+                                <div class="text-xs text-gray-600">Indian Academy of Neurology</div>
+                            </div>
+                            <div class="bg-white p-3 rounded-lg shadow-sm">
+                                <div class="text-sm font-medium text-gray-900">AAN</div>
+                                <div class="text-xs text-gray-600">American Academy of Neurology</div>
+                            </div>
+                            <div class="bg-white p-3 rounded-lg shadow-sm">
+                                <div class="text-sm font-medium text-gray-900">NSI</div>
+                                <div class="text-xs text-gray-600">Neurological Society of India</div>
+                            </div>
+                            <div class="bg-white p-3 rounded-lg shadow-sm">
+                                <div class="text-sm font-medium text-gray-900">ANEI</div>
+                                <div class="text-xs text-gray-600">Assoc. of Neuroscientists</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="space-y-6">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-medical-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-award text-white text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900">Awards & Recognition</h3>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-3">
+                                <i class="fas fa-trophy text-yellow-500 mt-1"></i>
+                                <div>
+                                    <div class="font-medium text-gray-900">IAP Young Scholar Quiz Award</div>
+                                    <div class="text-sm text-gray-600">Indian Academy of Pediatrics</div>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <i class="fas fa-trophy text-yellow-500 mt-1"></i>
+                                <div>
+                                    <div class="font-medium text-gray-900">IACM Quiz Award</div>
+                                    <div class="text-sm text-gray-600">Research excellence in stroke and movement disorders</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="border-t pt-4">
+                            <div class="text-sm text-gray-600 text-center">
+                                Research presentations at national forums on stroke and movement disorders
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: AboutSection -->
+
+    <!-- @COMPONENT: ServicesSection -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                    Neurological Specialties
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive care for a wide range of neurological conditions with advanced treatment approaches
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- @MAP: services.map(service => ( -->
+                <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                    <div class="w-12 h-12 bg-medical-blue rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-brain text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Epilepsy & Seizure Disorders</h3>
+                    <p class="text-gray-600 mb-4">Comprehensive seizure work-up, diagnosis, and advanced treatment protocols for all types of epilepsy.</p>
+                    <div class="text-medical-blue font-medium">Learn More →</div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                    <div class="w-12 h-12 bg-medical-blue rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-heartbeat text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Stroke & TIA Treatment</h3>
+                    <p class="text-gray-600 mb-4">Emergency stroke care, prevention strategies, and rehabilitation for transient ischemic attacks.</p>
+                    <div class="text-medical-blue font-medium">Learn More →</div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                    <div class="w-12 h-12 bg-medical-blue rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-head-side-virus text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Headache Disorders</h3>
+                    <p class="text-gray-600 mb-4">Specialized treatment for migraines, tension headaches, and complex headache syndromes.</p>
+                    <div class="text-medical-blue font-medium">Learn More →</div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                    <div class="w-12 h-12 bg-medical-blue rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-eye text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Vertigo & Neuro-ophthalmology</h3>
+                    <p class="text-gray-600 mb-4">Diagnosis and treatment of balance disorders, dizziness, and vision-related neurological issues.</p>
+                    <div class="text-medical-blue font-medium">Learn More →</div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                    <div class="w-12 h-12 bg-medical-blue rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-dna text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Neuromuscular Disorders</h3>
+                    <p class="text-gray-600 mb-4">Treatment for Guillain-Barré syndrome, CIDP, myasthenia gravis, and muscular dystrophy.</p>
+                    <div class="text-medical-blue font-medium">Learn More →</div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                    <div class="w-12 h-12 bg-medical-blue rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-walking text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Movement Disorders</h3>
+                    <p class="text-gray-600 mb-4">Expert care for Parkinson's disease, dystonia, and other movement-related conditions.</p>
+                    <div class="text-medical-blue font-medium">Learn More →</div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                    <div class="w-12 h-12 bg-medical-blue rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-shield-virus text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Demyelinating Diseases</h3>
+                    <p class="text-gray-600 mb-4">Specialized treatment for MS, neuromyelitis optica spectrum disorder (NMOSD).</p>
+                    <div class="text-medical-blue font-medium">Learn More →</div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                    <div class="w-12 h-12 bg-medical-blue rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-memory text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Dementia & Cognitive Disorders</h3>
+                    <p class="text-gray-600 mb-4">Comprehensive care for Alzheimer's disease and related cognitive decline conditions.</p>
+                    <div class="text-medical-blue font-medium">Learn More →</div>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ServicesSection -->
+
+    <!-- @COMPONENT: TestimonialsSection -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                    Patient Testimonials
+                </h2>
+                <div class="flex items-center justify-center space-x-2 mb-4">
+                    <div class="flex space-x-1">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-gray-900">4.9/5</span>
+                    <span class="text-gray-600">(290+ Reviews)</span>
+                </div>
+                <p class="text-xl text-gray-600">
+                    Real feedback from patients who experienced exceptional neurological care
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- @MAP: testimonials.map(testimonial => ( -->
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="flex space-x-1">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                        </div>
+                        <span class="ml-2 text-sm text-gray-600">Verified Patient</span>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "Dr. Chowdhury's attentiveness and empathy made all the difference in my stroke recovery. His diagnostic clarity and treatment approach gave me hope during a difficult time."
+                    </p>
+                    <div class="text-sm text-gray-600">
+                        - Stroke Recovery Patient
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="flex space-x-1">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                        </div>
+                        <span class="ml-2 text-sm text-gray-600">Verified Patient</span>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "Excellent treatment for my epilepsy. Dr. Chowdhury's expertise and personalized care plan have significantly improved my quality of life. Highly recommended!"
+                    </p>
+                    <div class="text-sm text-gray-600">
+                        - Epilepsy Patient
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="flex space-x-1">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                        </div>
+                        <span class="ml-2 text-sm text-gray-600">Verified Patient</span>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "My chronic migraines are finally under control thanks to Dr. Chowdhury's thorough approach. His bedside manner is exceptional and treatment very effective."
+                    </p>
+                    <div class="text-sm text-gray-600">
+                        - Migraine Patient
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="flex space-x-1">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                        </div>
+                        <span class="ml-2 text-sm text-gray-600">Verified Patient</span>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "Professional, knowledgeable, and caring. Dr. Chowdhury explained my Parkinson's condition clearly and provided hope with an excellent treatment plan."
+                    </p>
+                    <div class="text-sm text-gray-600">
+                        - Movement Disorder Patient
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="flex space-x-1">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                        </div>
+                        <span class="ml-2 text-sm text-gray-600">Verified Patient</span>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "Amazing doctor with years of experience. His approach to treating my neuromuscular condition has been life-changing. Grateful for his expertise."
+                    </p>
+                    <div class="text-sm text-gray-600">
+                        - Neuromuscular Patient
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="flex space-x-1">
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                            <i class="fas fa-star text-yellow-400"></i>
+                        </div>
+                        <span class="ml-2 text-sm text-gray-600">Verified Patient</span>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "Dr. Chowdhury's expertise in demyelinating diseases is remarkable. His treatment for my MS has significantly improved my symptoms and outlook."
+                    </p>
+                    <div class="text-sm text-gray-600">
+                        - MS Patient
+                    </div>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: TestimonialsSection -->
+
+    <!-- @COMPONENT: ContactSection -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                    Book Your Consultation
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Multiple convenient locations across Kolkata with flexible scheduling options
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8 mb-12">
+                <!-- @MAP: locations.map(location => ( -->
+                <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-medical-blue rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-hospital text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-900">Manipal Hospital</h3>
+                            <p class="text-sm text-gray-600">Mukundapur</p>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-map-marker-alt text-medical-blue mt-1"></i>
+                            <div class="text-sm text-gray-700">
+                                Barakhola Lane, Purba Jadavpur<br>
+                                (behind Metro Cash & Carry)<br>
+                                Kolkata 700099
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-clock text-medical-blue"></i>
+                            <div class="text-sm text-gray-700">Mon-Fri: 12:00 PM - 3:00 PM</div>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-rupee-sign text-medical-blue"></i>
+                            <div class="text-sm text-gray-700">Consultation: ₹1,200</div>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-success-green text-white py-3 rounded-lg font-medium hover:bg-green-600 transition-colors">
+                        Book at Manipal Hospital
+                    </button>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-medical-blue rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-hospital text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-900">Fortis Hospital</h3>
+                            <p class="text-sm text-gray-600">Anandapur</p>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-map-marker-alt text-medical-blue mt-1"></i>
+                            <div class="text-sm text-gray-700">
+                                730, Eastern Metropolitan Bypass<br>
+                                Anandapur, Kolkata
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-clock text-medical-blue"></i>
+                            <div class="text-sm text-gray-700">As per listing (PM hours)</div>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-rupee-sign text-medical-blue"></i>
+                            <div class="text-sm text-gray-700">Consultation: ₹1,500</div>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-success-green text-white py-3 rounded-lg font-medium hover:bg-green-600 transition-colors">
+                        Book at Fortis Hospital
+                    </button>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-medical-blue rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-clinic-medical text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-900">Santoshpur Clinic</h3>
+                            <p class="text-sm text-gray-600">Private Practice</p>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-start space-x-3">
+                            <i class="fas fa-map-marker-alt text-medical-blue mt-1"></i>
+                            <div class="text-sm text-gray-700">
+                                C-276 EM Bypass<br>
+                                Ajoy Nagar / Survey Park<br>
+                                (adjacent to Ajoynagar More)
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-clock text-medical-blue"></i>
+                            <div class="text-sm text-gray-700">Tue & Thu: 5:00 PM - 6:00 PM</div>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-rupee-sign text-medical-blue"></i>
+                            <div class="text-sm text-gray-700">Consultation: ₹400</div>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-success-green text-white py-3 rounded-lg font-medium hover:bg-green-600 transition-colors">
+                        Book at Santoshpur
+                    </button>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+            
+            <div class="bg-medical-blue rounded-2xl p-8 text-center text-white">
+                <h3 class="text-2xl font-bold mb-4">Need Immediate Assistance?</h3>
+                <p class="text-lg mb-6 opacity-90">
+                    Call directly or book online through our partner platforms
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="tel:+919073123173" class="bg-white text-medical-blue px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                        <i class="fas fa-phone mr-2"></i>
+                        +91 90731 23173
+                    </a>
+                    <button class="border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-medical-blue transition-colors">
+                        <i class="fas fa-calendar mr-2"></i>
+                        Online Booking
+                    </button>
+                </div>
+                
+                <div class="mt-6 pt-6 border-t border-blue-400">
+                    <p class="text-sm opacity-80">
+                        Also available on: Practo • Skedoc • CrediHealth • Timesmed • Lybrate
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ContactSection -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="col-span-2">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-medical-blue rounded-full flex items-center justify-center">
+                            <i class="fas fa-brain text-white text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold">Dr. Tridib Chowdhury</h3>
+                            <p class="text-sm text-gray-400">Neurologist</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Expert neurological care with 22+ years of experience. Specialized in epilepsy, stroke, headache disorders, and movement disorders.
+                    </p>
+                    <div class="flex space-x-4">
+                        <i class="fab fa-facebook text-2xl text-gray-400 hover:text-medical-blue cursor-pointer transition-colors"></i>
+                        <i class="fab fa-twitter text-2xl text-gray-400 hover:text-medical-blue cursor-pointer transition-colors"></i>
+                        <i class="fab fa-linkedin text-2xl text-gray-400 hover:text-medical-blue cursor-pointer transition-colors"></i>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <div class="space-y-2">
+                        <a href="#about" class="block text-gray-400 hover:text-white transition-colors">About</a>
+                        <a href="#services" class="block text-gray-400 hover:text-white transition-colors">Services</a>
+                        <a href="#testimonials" class="block text-gray-400 hover:text-white transition-colors">Reviews</a>
+                        <a href="#contact" class="block text-gray-400 hover:text-white transition-colors">Contact</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Specialties</h4>
+                    <div class="space-y-2 text-sm">
+                        <div class="text-gray-400">Epilepsy Treatment</div>
+                        <div class="text-gray-400">Stroke Care</div>
+                        <div class="text-gray-400">Headache Disorders</div>
+                        <div class="text-gray-400">Movement Disorders</div>
+                        <div class="text-gray-400">Neuromuscular Conditions</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Dr. Tridib Chandra Chowdhury. All rights reserved. | Professional medical website designed for patient care.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        // TODO: Implement business logic, API calls, or state management
+        
+        // Smooth scrolling for navigation links
+        (function() {
+            document.addEventListener('DOMContentLoaded', function() {
+                const links = document.querySelectorAll('a[href^="#"]');
+                
+                links.forEach(link => {
+                    link.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        const targetId = this.getAttribute('href');
+                        const targetElement = document.querySelector(targetId);
+                        
+                        if (targetElement) {
+                            targetElement.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'start'
+                            });
+                        }
+                    });
+                });
+            });
+        })();
+        
+        // Mobile menu toggle
+        (function() {
+            const mobileMenuButton = document.querySelector('.md\\:hidden button');
+            // TODO: Implement mobile menu functionality
+        })();
+        
+        // Booking button interactions
+        (function() {
+            const bookingButtons = document.querySelectorAll('button[class*="success-green"]');
+            
+            bookingButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // TODO: Implement booking system integration
+                    console.log('Booking button clicked:', this.textContent);
+                });
+            });
+        })();
+        
+        // Contact form handling
+        (function() {
+            // TODO: Implement contact form submission logic
+        })();
+    </script>
+</body>
+</html>
